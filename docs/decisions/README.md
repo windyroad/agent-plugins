@@ -11,13 +11,13 @@ Compact rendered index of every ADR's chosen option, confirmation criteria, and 
 
 For deep-dive — creating, evolving, ratifying, or contesting a decision — open the per-ADR file directly. `/wr-architect:create-adr`, `/wr-architect:capture-adr`, and `/wr-architect:review-decisions` all keep the full body in scope. Decision Drivers, Considered Options bodies, Pros and Cons, Consequences narrative, and Reassessment Criteria are intentionally NOT in this routine view — they live in the per-ADR body.
 
-**Total ADRs:** 143 (128 in-force, 15 historical)
+**Total ADRs:** 144 (129 in-force, 15 historical)
 
 ---
 
 ## In-force decisions
 
-_128 ADRs. These are the current rules. The architect agent reads this section first for routine compliance review._
+_129 ADRs. These are the current rules. The architect agent reads this section first for routine compliance review._
 
 ### ADR-002 — Monorepo with Independently Installable Per-Plugin Packages
 **Status:** proposed | **Oversight:** confirmed
@@ -646,6 +646,10 @@ _128 ADRs. These are the current rules. The architect agent reads this section f
 
 ### ADR-145 — Architect report completeness at the existing review boundary
 **Status:** proposed | **Oversight:** unconfirmed
+
+### ADR-148 — Claude behavioural evaluations are opt-in in CI
+**Status:** proposed | **Oversight:** unconfirmed
+**Chosen:** Chosen option: **Default to skipping the Claude job and require explicit repository opt-in**. Run the job only when the GitHub Actions repository variable `RUN_CLAUDE_EVALS` is `true`. An absent or false value skips the job. This replaces t...
 
 ---
 

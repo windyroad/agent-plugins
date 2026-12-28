@@ -153,6 +153,7 @@ jobs:
   # Planning runs separately when its behavioral inputs change.
   eval-agents:
     name: Agent-Prose Behavioural Evals
+    if: vars.RUN_CLAUDE_EVALS == 'true'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v5
