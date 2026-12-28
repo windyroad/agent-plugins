@@ -1,5 +1,15 @@
 # @windyroad/problem
 
+## 3.8.0
+
+### Minor Changes
+
+- 84d01d6: Choose Local or GitHub Issues for incident and problem tracking. Choosing GitHub migrates all existing records, preserves their history and lifecycle states, and verifies rewritten links before switching trackers.
+
+### Patch Changes
+
+- fcb8945: Keep delivery plans and their history on child increments when creating or updating outcomes, comments and replans. Preserve confirmed results, evidence and required constraints while keeping operational next actions on increments and tasks.
+
 ## 3.7.7
 
 ### Patch Changes
