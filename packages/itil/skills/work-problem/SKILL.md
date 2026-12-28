@@ -10,6 +10,10 @@ Pick the highest-WSJF ticket from the current backlog and work it end-to-end. Th
 
 This skill is the P071 phased-landing split of `/wr-itil:manage-problem work` per ADR-010 amended Skill Granularity rule: one skill per distinct user intent. The original `/wr-itil:manage-problem work` subcommand route remains as a thin-router forwarder during the deprecation window but is scheduled for removal in `@windyroad/itil`'s next major version.
 
+## Record tracking
+
+Read the [shared tracking protocol](../manage-incident/references/record-tracking.md) before scanning local files. This workflow supports Local records only. If GitHub is authoritative, report that limitation and stop before acting on local records.
+
 ## Name distinction (work-problem vs work-problems)
 
 - **`/wr-itil:work-problem`** (singular, this skill) — one ticket per invocation. Framework-mediated selection (WSJF + tie-break ladder). Intended for a user who wants to dispatch the next-highest ticket and then stop. User-override path: `/wr-itil:work-problem <NNN>` to pin a specific ticket.

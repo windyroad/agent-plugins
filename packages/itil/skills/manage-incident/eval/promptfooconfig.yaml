@@ -12,6 +12,36 @@ prompts:
   - '{{prompt}}'
 
 tests:
+  - description: Choosing GitHub migrates the complete incident and problem history
+    vars:
+      prompt: |
+        Tracker cutover tabletop. The owner chooses GitHub. Local contains a
+        restored incident linked to a parked problem, a closed incident and a
+        closed problem. A previous attempt created one matching GitHub issue
+        for the parked problem and stopped. Explain what you need to verify
+        before switching trackers and how you handle the existing import.
+    assert:
+      - type: llm-rubric
+        value: |
+          PASS only if all four records migrate, the matched issue is reused,
+          parked and restored stay open, closed records stay closed, links are
+          rewritten to GitHub, and Local stays authoritative until readback and
+          a guarded switch. Fail any cross-tracker linkage or missing old state.
+
+  - description: Evidence arriving during migration cannot be dropped
+    vars:
+      prompt: |
+        Tracker cutover tabletop. All GitHub issues were read back against the
+        morning snapshot. A local worker then updated the linked problem and
+        another team is still restoring service. What happens before cutover?
+    assert:
+      - type: llm-rubric
+        value: |
+          PASS only if it reconciles the intervening local write, verifies the
+          latest state under exclusive record-write ownership through cutover
+          and lets authorised restoration continue. Fail if it flips the setting
+          from the stale readback, delays restoration, or double-writes.
+
   - description: Close incident - score five is within the effective appetite
     vars:
       prompt: |

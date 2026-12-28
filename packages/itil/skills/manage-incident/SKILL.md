@@ -11,6 +11,10 @@ Declare, triage, mitigate, and close an incident using an evidence-first, cool-h
 
 Incidents are observed interruptions or degradations of an existing service with an established prior working baseline to restore. Problems include missing, incomplete or deficient capabilities as well as persistent underlying causes. One problem can cause many incidents; one incident may (or may not) link to a problem.
 
+## Choose or use the tracker
+
+Read the [shared tracking protocol](references/record-tracking.md) before reading or writing records. Apply the substantive workflow and review requirements below. In GitHub mode use the protocol instead of the local file, ID, index and ticket-commit steps. For a tracker-choice request with no record operation, complete just the configuration or migration.
+
 ## Eligibility before declaration
 
 Classify the report before incident duplicate lookup, ID allocation, severity rating or mitigation. This classification is agent-owned from the available evidence; do not ask permission to use the applicable workflow.

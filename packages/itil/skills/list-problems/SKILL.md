@@ -10,6 +10,10 @@ Display the current problem backlog — open and known-error tickets — sorted 
 
 This skill is the P071 phased-landing split of `/wr-itil:manage-problem list` per ADR-010 amended Skill Granularity rule: one skill per distinct user intent. The original `/wr-itil:manage-problem list` subcommand route remains as a thin-router forwarder during the deprecation window but is scheduled for removal in `@windyroad/itil`'s next major version.
 
+## Record tracking
+
+Read the [shared tracking protocol](../manage-incident/references/record-tracking.md) before reading or writing records. Apply the substantive workflow and review requirements below. In GitHub mode use the protocol instead of the local file, ID, index and ticket-commit steps. For a tracker-choice request with no record operation, complete just the configuration or migration.
+
 ## Scope
 
 Included in the ranking table (RFC-002 migration window — each glob is dual-tolerant, covering BOTH the flat `docs/problems/<NNN>-<title>.<state>.md` filename-suffix layout AND the per-state subdir `docs/problems/<state>/<NNN>-<title>.md` layout):

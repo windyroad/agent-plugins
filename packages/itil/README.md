@@ -22,7 +22,14 @@ Bugs recur. Incidents repeat. Without a disciplined process, you fix symptoms in
 - **Reversible mitigations first** — rollback, feature flag, restart, route away
 - **Automatic handoff** to problem management once service is restored
 
-Tickets live in `docs/problems/` and `docs/incidents/` as markdown files — version-controlled and always accessible.
+## Choose where records live
+
+Ask ITIL to use **Local** or **GitHub Issues** for incidents and problems.
+Local keeps version-controlled Markdown in `docs/incidents/` and `docs/problems/`.
+Choosing GitHub moves all existing incident and problem records, including
+closed records, into one repository and rewrites their links. GitHub takes over
+after the records and links have been verified. Unattended backlog processing
+and local index maintenance currently require Local tracking.
 
 Room is reserved for peer ITIL skills (change, continual improvement) under the same plugin as they are added.
 

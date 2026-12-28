@@ -11,13 +11,13 @@ Compact rendered index of every ADR's chosen option, confirmation criteria, and 
 
 For deep-dive — creating, evolving, ratifying, or contesting a decision — open the per-ADR file directly. `/wr-architect:create-adr`, `/wr-architect:capture-adr`, and `/wr-architect:review-decisions` all keep the full body in scope. Decision Drivers, Considered Options bodies, Pros and Cons, Consequences narrative, and Reassessment Criteria are intentionally NOT in this routine view — they live in the per-ADR body.
 
-**Total ADRs:** 144 (129 in-force, 15 historical)
+**Total ADRs:** 145 (130 in-force, 15 historical)
 
 ---
 
 ## In-force decisions
 
-_129 ADRs. These are the current rules. The architect agent reads this section first for routine compliance review._
+_130 ADRs. These are the current rules. The architect agent reads this section first for routine compliance review._
 
 ### ADR-002 — Monorepo with Independently Installable Per-Plugin Packages
 **Status:** proposed | **Oversight:** confirmed
@@ -646,6 +646,10 @@ _129 ADRs. These are the current rules. The architect agent reads this section f
 
 ### ADR-145 — Architect report completeness at the existing review boundary
 **Status:** proposed | **Oversight:** unconfirmed
+
+### ADR-147 — Incident and problem records use Local or GitHub tracking
+**Status:** proposed | **Oversight:** confirmed
+**Chosen:** Chosen option: **Choose one tracker for all incidents and problems**. Tom confirmed the revised workflow in this Codex chat on 2026-12-23: “ratified”, following the brief that all records migrate together, links point to GitHub, and Git...
 
 ### ADR-148 — Claude behavioural evaluations are opt-in in CI
 **Status:** proposed | **Oversight:** unconfirmed

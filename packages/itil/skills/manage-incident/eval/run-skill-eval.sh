@@ -8,5 +8,9 @@ if [[ "${1:-}" =~ /wr-itil:(close-incident|link-incident|mitigate-incident|resto
 fi
 
 skill_text="$(cat "$skill_md")"
+if [[ "${1:-}" == *"Tracker cutover tabletop"* ]]; then
+  skill_text+=$'\n\n'
+  skill_text+="$(cat "$script_dir/../references/record-tracking.md")"
+fi
 cd "${TMPDIR:-/tmp}"
 exec claude -p --tools "" --append-system-prompt "$skill_text" "${1:-}"

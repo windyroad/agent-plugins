@@ -10,6 +10,10 @@ Reconcile `docs/problems/README.md` against on-disk ticket state when drift is d
 
 This skill closes that gap. It runs the diagnose-only mechanical drift detector, then applies the corrections to the README in a way that preserves human-curated narrative content.
 
+## Record tracking
+
+Read the [shared tracking protocol](../manage-incident/references/record-tracking.md) before scanning local files. This workflow supports Local records only. If GitHub is authoritative, report that limitation and stop before acting on local records.
+
 ## Scope
 
 Reconcile drift between `docs/problems/README.md` and these on-disk ticket states:

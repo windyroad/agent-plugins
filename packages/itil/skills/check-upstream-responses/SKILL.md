@@ -10,6 +10,10 @@ Poll the upstream issues we have filed via `/wr-itil:report-upstream` and surfac
 
 This is **Phase 1** of P249. Phase 1 covers the **us-as-upstream-reporter** half (we polling our own filed-upstream reports). Phase 2 — the external-reporter-as-our-reporter half (plugin users polling responses to reports they filed against this repo) — is deferred to a separate iter.
 
+## Record tracking
+
+Read the [shared tracking protocol](../manage-incident/references/record-tracking.md) before scanning local files. This workflow supports Local records only. If GitHub is authoritative, report that limitation and stop before acting on local records.
+
 ## Scope
 
 In scope:

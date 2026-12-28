@@ -1,6 +1,6 @@
 ---
 name: wr-itil:manage-problem
-description: Create, update, or transition a problem ticket using an ITIL-aligned problem management workflow with WSJF prioritisation. Supports creating new problems, updating root cause analysis, transitioning status, and closing problems.
+description: Create, update, or transition a problem ticket using an ITIL-aligned problem management workflow with WSJF prioritisation. Also choose Local or GitHub Issues for incident and problem tracking and migrate existing records when choosing GitHub.
 allowed-tools: Read, Write, Edit, Bash, Glob, Grep, AskUserQuestion, Skill
 deprecated-arguments: true
 ---
@@ -8,6 +8,10 @@ deprecated-arguments: true
 # Problem Management Skill
 
 Create, update, or transition problem tickets following an ITIL-aligned problem management process. This skill is the authoritative definition of the problem management workflow — no separate process document is needed.
+
+## Record tracking
+
+Read the [shared tracking protocol](../manage-incident/references/record-tracking.md) before reading or writing records. Apply the substantive workflow and review requirements below. In GitHub mode use the protocol instead of the local file, ID, index and ticket-commit steps. For a tracker-choice request with no record operation, complete just the configuration or migration.
 
 ## Output Formatting
 

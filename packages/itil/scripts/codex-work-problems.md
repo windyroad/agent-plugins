@@ -7,6 +7,10 @@ description: Drain the ITIL problem backlog in WSJF order using isolated Codex C
 
 Continuously work the highest-priority actionable problem until the backlog is drained, the user stops, or a real governance dependency requires human direction. Run each selected problem in one fresh `codex exec` process and consume its structured result before continuing.
 
+## Record tracking
+
+Read the [shared tracking protocol](../manage-incident/references/record-tracking.md) before scanning local files. This workflow supports Local records only. If GitHub is authoritative, report that limitation and stop before acting on local records.
+
 ## Preflight
 
 1. If `docs/problems/` is absent, direct the user to `/wr-itil:scaffold-intake` and stop.

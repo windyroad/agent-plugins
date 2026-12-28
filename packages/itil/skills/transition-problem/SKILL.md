@@ -12,6 +12,10 @@ This skill is phase 4 of the P071 phased-landing split of `/wr-itil:manage-probl
 
 The deprecated `/wr-itil:manage-problem <NNN> known-error` subcommand route remains as a one-way forwarder during the deprecation window but is scheduled for removal in `@windyroad/itil`'s next major version.
 
+## Record tracking
+
+Read the [shared tracking protocol](../manage-incident/references/record-tracking.md) before reading or writing records. Apply the substantive workflow and review requirements below. In GitHub mode use the protocol instead of the local file, ID, index and ticket-commit steps. For a tracker-choice request with no record operation, complete just the configuration or migration.
+
 ## Arguments
 
 - `<NNN>` — the ticket ID (data parameter, e.g. `042`). Required.
