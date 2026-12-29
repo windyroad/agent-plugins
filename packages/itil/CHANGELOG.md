@@ -1,5 +1,11 @@
 # @windyroad/problem
 
+## 3.8.1
+
+### Patch Changes
+
+- 1b00b8f: Planning now checks whether extra work helps deliver the agreed result. It drops unnecessary steps and continues while preserving required safeguards.
+
 ## 3.8.0
 
 ### Minor Changes
